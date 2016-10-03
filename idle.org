@@ -26,15 +26,23 @@
 
 cadvisor (each 10 sec log into influx, monitor one physical compute node)
 
+* Get results
+First, find the name of the host machine.
+#+BEGIN_SRC sh
+cd results
+vagrant up idle
+XPHOST=`vagrant ssh-config idle | grep HostName | awk '{print $2}'`
+#+END_SRC
+
+Then, create ssh tunnels
+#+BEGIN_SRC  sh
+# Get an access to the grafana
+ssh -NL 3000:${XPHOST}:3000 rennes.g5k
+# Get an access to the nginx with kolla logs
+ssh -NL 8000:${XPHOST}:8000 rennes.g5k
+#+END_SRC
+
 * Results
-** Access graphes
-: ssh -NL 3000:10.158.4.1:3000 rennes.g5k
-
-- 20/5 :: [[http://localhost:3000/dashboard/db/grafana-20-5]]
-- 20/10 :: [[http://localhost:3000/dashboard/db/grafana-20-10-cadvisor]]
-- 20/25 :: [[http://localhost:3000/dashboard/db/grafana-20-25]]
-- 20/50 :: [[http://localhost:3000/dashboard/db/grafana-20-50]]
-
 ** Nova API
 Purpose: Nova API is the user-facing interface to all OS services.
 Nova API processes client REST requests, which typically involve
