@@ -29,5 +29,5 @@
 First, find the name of the host machine.
 #+BEGIN_SRC sh
 cd results
-vagrant up idle
+vagrant up load-ded
 #+END_SRC
