@@ -31,3 +31,16 @@ First, find the name of the host machine.
 cd results
 vagrant up load-ded
 #+END_SRC
+
+* Experimental protocol
+
+#+BEGIN_SRC sh
+for #compute in {100, 200, 500, 1000}
+    deploy fresh openstack
+    boot_and_delete concurrency=50 times=2*#compute
+    wait
+    boot_and_list concurrency=50 times=2*#compute
+    wait
+    gather result
+#+END_SRC
+
