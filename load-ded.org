@@ -38,9 +38,21 @@ vagrant up load-ded
 for #compute in {100, 200, 500, 1000}
     deploy fresh openstack
     boot_and_delete concurrency=50 times=2*#compute
-    wait
+    wait 5 min
     boot_and_list concurrency=50 times=2*#compute
-    wait
+    wait 5 min
     gather result
 #+END_SRC
+
+More briefly : 
+#+BEGIN_SRC sh
+./kolla-g5k benchs vanilla-boot-delete-then-boot-list.txt --times xxx --concurrency yyy --wait 300
+#+END_SRC sh
+
+#+BEGIN_SRC sh
+> cat vanilla-boot-delete-then-boot-list.txt
+disco-rally-boot-and-delete.json
+disco-rally-boot-and-list.json
+#+END_SRC sh
+
 
