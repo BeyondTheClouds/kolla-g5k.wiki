@@ -24,3 +24,10 @@
 - memcached-node :: memcached, cadvisor, collectd, heka
 - rabbitmq-node :: rabbitmq, cadvisor, collectd, heka
 - mariadb-node :: mariadb, cadvisor, collectd, heka
+
+* Get results
+First, find the name of the host machine.
+#+BEGIN_SRC sh
+cd results
+vagrant up idle
+#+END_SRC
