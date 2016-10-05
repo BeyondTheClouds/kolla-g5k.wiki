@@ -239,7 +239,7 @@ Pool of connections are used for the connections to the
  - DB and 
  - Messaging middleware
 
-For the DB it relies on the sqlalchemy pooling system : http://docs.sqlalchemy.org/en/latest/core/pooling.html
+For the DB it relies on the sqlalchemy pooling system : [[http://docs.sqlalchemy.org/en/latest/core/pooling.html]]
 This can be controlled on the openstack side from the following parameters : 
 
 - (nova default) max_overflow (= None),max_pool_size (= None), pool_timeout (= None)
@@ -247,5 +247,5 @@ This can be controlled on the openstack side from the following parameters :
 - (kolla default)max_overflow (= 1000),max_pool_size (= 50), pool_timeout (= -1)
  
 
-ref : http://docs.openstack.org/mitaka/config-reference/compute/config-options.html#nova-common
+ref : [[http://docs.openstack.org/mitaka/config-reference/compute/config-options.html#nova-common]]
 
