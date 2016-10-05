@@ -231,3 +231,21 @@ Observation: 1 SELECT and 1 UPDATE / 25s / agent
 *** Low level access to all mariadb queries
 This could be used to see what's missing:
 [[https://mariadb.com/kb/en/mariadb/general-query-log/]]
+
+
+* Notes on connection pooling
+
+Pool of connections are used for the connections to the 
+ - DB and 
+ - Messaging middleware
+
+For the DB it relies on the sqlalchemy pooling system : http://docs.sqlalchemy.org/en/latest/core/pooling.html
+This can be controlled on the openstack side from the following parameters : 
+
+- (nova default) max_overflow (= None),max_pool_size (= None), pool_timeout (= None)
+- (sqlalchemy default) max_overflow (= 10),max_pool_size (= 5), pool_timeout (= 30)
+- (kolla default)max_overflow (= 1000),max_pool_size (= 50), pool_timeout (= -1)
+ 
+
+ref : http://docs.openstack.org/mitaka/config-reference/compute/config-options.html#nova-common
+
