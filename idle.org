@@ -188,7 +188,7 @@ Memcached is constant in number of get/hit/miss/set.
 **** computes periodically sends their instances uuid
 See [[https://github.com/openstack/nova/blob/35b2132723cf2412e42bb5e52f72abaef31dadbd/nova/scheduler/host_manager.py#L682]]
 
-Controlled by the configuration parameter : `scheduler_instance_sync_interval` : 
+Controlled by the configuration parameter : ~scheduler_instance_sync_interval~ : 
 [[https://github.com/openstack/nova/blob/407e659eb9c228eb1ec06ec49864279aeab0a1a1/nova/conf/compute.py#L438]]
 
 - 100 computes -> 5039 times in 1h48 -> 46 per minutes
@@ -224,6 +224,8 @@ with 12 matches/min/compute
 
 one match is in this context at least one select and sometimes one
 (select + one update : service update).
+
+Every nova service is reporing its state periodically : it's controlled by the param ~report_interval~ in nova.conf
 
 *** neutron-server
 **** From the neutron-server logs (=connection_debug=100=)
