@@ -226,6 +226,7 @@ one match is in this context at least one select and sometimes one
 (select + one update : service update).
 
 Every nova service is reporing its state periodically : it's controlled by the param ~report_interval~ in nova.conf
+[[https://github.com/openstack/nova/blob/407e659eb9c228eb1ec06ec49864279aeab0a1a1/nova/conf/service.py#L24]]
 
 *** neutron-server
 **** From the neutron-server logs (=connection_debug=100=)
