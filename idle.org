@@ -188,7 +188,8 @@ Memcached is constant in number of get/hit/miss/set.
 **** computes periodically sends their instances uuid
 See [[https://github.com/openstack/nova/blob/35b2132723cf2412e42bb5e52f72abaef31dadbd/nova/scheduler/host_manager.py#L682]]
 
-Controlled by the configuration parameter : `scheduler_instance_sync_interval` : https://github.com/openstack/nova/blob/407e659eb9c228eb1ec06ec49864279aeab0a1a1/nova/conf/compute.py#L438
+Controlled by the configuration parameter : `scheduler_instance_sync_interval` : 
+[[https://github.com/openstack/nova/blob/407e659eb9c228eb1ec06ec49864279aeab0a1a1/nova/conf/compute.py#L438]]
 
 - 100 computes -> 5039 times in 1h48 -> 46 per minutes
 - 200 computes -> 4285 times in 1h25 -> 50 per minutes (do we really
@@ -196,6 +197,8 @@ Controlled by the configuration parameter : `scheduler_instance_sync_interval` :
   results we have this is fixed (TODO put the right number here)
 - 500 computes -> 18223 times in 1h14 -> 246 per minutes
 - 1000 computes -> 34996 times in 1h11 -> 500 per minutes -> 8.3 /s
+
+Those number are consistent since by default instances are synced every 120s.
 
 **** nova-scheduler runs some periodic tasks (but the frequency shouldn't depend on the number of c nodes)
 See [[https://github.com/openstack/nova/blob/35b2132723cf2412e42bb5e52f72abaef31dadbd/nova/scheduler/manager.py#L79]]
