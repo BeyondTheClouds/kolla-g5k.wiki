@@ -1,11 +1,13 @@
+* XPs
+
+- [[xp-idle]]
+- [[xp-load-ded]]
+- [[xp-load-clust-rabbitmq]]
+
+
 * Metrics
 
 - [[Metrics-HAProxy]]
 - [[Metrics-RabbitMQ]]
 
-* XPs
-
-- [[idle]]
-- [[load-ded]]
-- [[load-clust-rabbitmq]]
 
