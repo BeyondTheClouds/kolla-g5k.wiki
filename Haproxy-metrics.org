@@ -1,4 +1,7 @@
-Server  metrics:
+- collectd collects server + backend metrics
+- cadvisor collects container metrics 
+
+* collectd
 
 #+BEGIN_SRC  sh
 haproxy_value,host=paravance-29-kavlan-4.rennes.grid5000.fr,type=derive,type_instance=compress_bps_in
