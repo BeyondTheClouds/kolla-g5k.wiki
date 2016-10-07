@@ -97,3 +97,14 @@ Goal : see the effect of increasing the handshake timeout.
 ** Observation : 
   - No more timeout on rabbitmq logs
   - Every tests passed
+
+* load-clust-cpt20-nfk50-cond10-tuned-handshake-timeout
+
+Goal : try to absorb the load of the compute reports by increasing the number of conductors (here 10).
+
+** Observation : 
+  - some DB errors at the rally levels (deconnetion, reentrant calls)
+  - many time out
+  - many failures in rally tests
+
+** Conclusion : increasing the number of conductor obviously doesn't solve anything.
