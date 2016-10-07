@@ -1,0 +1,42 @@
+- collectd collect server metrics
+- cadvisor collect container metrics 
+
+* collectd
+#+BEGIN_SRC  sh
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.disk_free
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.disk_free_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.fd_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.fd_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.io_read_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.io_sync_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.io_write_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.mem_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.mem_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.sockets_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.sockets_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-36-kavlan-4],type=gauge,type_instance=node.uptime
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.disk_free
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.disk_free_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.fd_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.fd_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.io_read_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.io_sync_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.io_write_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.mem_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.mem_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.sockets_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.sockets_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-39-kavlan-4],type=gauge,type_instance=node.uptime
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.disk_free
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.disk_free_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.fd_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.fd_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.io_read_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.io_sync_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.io_write_avg_time
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.mem_limit
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.mem_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.sockets_total
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.sockets_used
+rabbitmq_value,host=paravance-36-kavlan-4.rennes.grid5000.fr,instance=[name\=rabbit@paravance-41-kavlan-4],type=gauge,type_instance=node.uptime
+#+END_SRC  sh
