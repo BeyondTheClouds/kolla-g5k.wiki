@@ -103,7 +103,9 @@ Goal : see the effect of increasing the handshake timeout.
 Goal : try to absorb the load of the compute reports by increasing the number of conductors (here 10).
 
 ** Observation : 
-  - (nova-scheduler) ComputeFilter returns 0 host
+  - (nova-scheduler) ComputeFilter returns 0 host: 
+~grep "ComputeFilter returned 0 hosts" nova-scheduler.log |grep -o "req-[[:alnum:]]*" | uniq |wc -l
+291~
   - some DB errors at the rally levels (deconnection, reentrant calls)
   - many time out
   - many failures in rally tests
