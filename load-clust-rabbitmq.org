@@ -80,7 +80,10 @@ Solutions:
 
 Goal : see the effect of applying the solution 1. & 2. of observation 1.
 
-** Observation : Compute filter is ok for every requests.
+** Observation : 
+
+ - Compute filter is ok for every requests (checked in nova-scheduler.log)
+ - Only 12 errors when deleting instances.
 
 ** Conclusion: Putting less load when updating the services state leads to better results.
 But since instances aren't sync often, scheduler have a less acurate view of the system. This could lead to more retries when running an "almost full" system.
@@ -89,6 +92,8 @@ But since instances aren't sync often, scheduler have a less acurate view of the
 
 * load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals-handshake-timeout
 
+Goal : see the effect of increasing the handshake timeout.
 
-** Observation : No more timeout on rabbitmq connection opening.
-
+** Observation : 
+  - No more timeout on rabbitmq logs
+  - Every tests passed
