@@ -55,6 +55,11 @@ disco-rally-boot-and-list.json
 
 ** load-clust-rabbit-cpt20-nfk50
 
+In nova-scheduler : ~ComputeFilter returns 0 host~ :  VMs can't find a host to start because compute are declared offline.
+
+Hypothesis : ~report_interval~ is too low and too much pressure on the system. Compute nodes state aren't updated within the ~service_down_time~ interval and thus declared offline.
+
+
 ** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals
 
 ** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals-handshake-timeout
