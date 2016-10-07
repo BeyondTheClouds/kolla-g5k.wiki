@@ -103,7 +103,8 @@ Goal : see the effect of increasing the handshake timeout.
 Goal : try to absorb the load of the compute reports by increasing the number of conductors (here 10).
 
 ** Observation : 
-  - some DB errors at the rally levels (deconnetion, reentrant calls)
+  - (nova-scheduler) ComputeFilter returns 0 host
+  - some DB errors at the rally levels (deconnection, reentrant calls)
   - many time out
   - many failures in rally tests
 
