@@ -110,4 +110,4 @@ Goal : try to absorb the load of the compute reports by increasing the number of
   - many time out
   - many failures in rally tests
 
-** Conclusion : increasing the number of conductor obviously doesn't solve anything.
+Conclusion : increasing the number of conductor obviously doesn't solve anything.
