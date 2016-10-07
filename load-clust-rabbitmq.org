@@ -53,4 +53,8 @@ disco-rally-boot-and-delete.json
 disco-rally-boot-and-list.json
 #+END_SRC sh
 
+** load-clust-rabbit-cpt20-nfk50
 
+** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals
+
+** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals-handshake-timeout
