@@ -104,7 +104,7 @@ Goal : try to absorb the load of the compute reports by increasing the number of
 
 ** Observation : 
   - (nova-scheduler) ComputeFilter returns 0 host: 
-~grep "ComputeFilter returned 0 hosts" nova-scheduler.log |grep -o "req-[[:alnum:]]*" | uniq |wc -l
+~grep "ComputeFilter returned 0 hosts" nova-scheduler.log |grep -o "req-[[:alnum:]]*" | uniq |wc -l ->
 291~
   - some DB errors at the rally levels (deconnection, reentrant calls)
   - many time out
