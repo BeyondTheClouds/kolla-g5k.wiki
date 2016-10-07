@@ -53,18 +53,42 @@ disco-rally-boot-and-delete.json
 disco-rally-boot-and-list.json
 #+END_SRC sh
 
-** load-clust-rabbit-cpt20-nfk50
+* load-clust-rabbit-cpt20-nfk50
 
-*** Observation 1
+** Observation 1
 
 In nova-scheduler : ~ComputeFilter returns 0 host~ :  VMs can't find a host to start because compute are declared offline.
 
 Hypothesis :  Compute nodes state aren't updated within the ~service_down_time~ interval and thus declared offline.
 
 Solutions : 
- - ~report_interval~ is too low and too much pressure on the system. Increasing it would put less pressure on the conductor and the DB. ~service_down_time~ must be increased accordingly.
- - scale the conductor 
+ 1. ~report_interval (10s)~ is too low and too much pressure on the system. Increasing it would put less pressure on the conductor and the DB. ~service_down_time~ must be increased accordingly.
+ 2. ~instance_sync_interval (120s) ~ is also putting some load on the scheduler. 
+ 3. scale the conductor 
 
-** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals
+** Observation 2
 
-** load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals-handshake-timeout
+In rabbitmq : Closing connections due to {handshake_timeout,frame_header} or {handshake_timeout, timeout}
+
+Hypothesis : Too much latency on rabbimq when opening a connection
+
+Solutions: 
+  - Increase the timeout
+  - Decrease the load 
+
+* load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals
+
+Goal : see the effect of applying the solution 1. & 2. of observation 1.
+
+** Observation : Compute filter is ok for every requests.
+
+** Conclusion: Putting less load when updating the services state leads to better results.
+But since instances aren't sync often, scheduler have a less acurate view of the system. This could lead to more retries when running an "almost full" system.
+
+
+
+* load-clust-rabbit-cpt20-nfk50-tuned-report-sync-intervals-handshake-timeout
+
+
+** Observation : No more timeout on rabbitmq connection opening.
+
