@@ -69,12 +69,12 @@ the database. Such proxy makes possible the communication between an
 upgraded system and an old version nova compute. The conductor handles
 requests that need reconfiguration and objects that need conversion.
 
-| Nova Conductor   |    5 |   10 |   25 |   50 |
-|------------------+------+------+------+------|
-| Mem max (MB)     | 2.47 | 2.47 | 2.45 | 2.47 |
-| CPU avg (#usage) | 1.22 | 2.00 | 3.68 | 7.00 |
-| Rx avg           | 122kB/s| 161kB/s| 560kB/s | 1.1MB/s|
-| Tx avg           | 85kB/s| 242kB/s| 360kB/s | 750kB/s|
+| Nova Conductor   |       5 |      10 |      25 |      50 |
+|------------------+---------+---------+---------+---------|
+| Mem max (MB)     |    2.47 |    2.47 |    2.45 |    2.47 |
+| CPU avg (#usage) |    1.22 |    2.00 |    3.68 |    7.00 |
+| Rx avg           | 122kB/s | 161kB/s | 560kB/s | 1.1MB/s |
+| Tx avg           |  85kB/s | 242kB/s | 360kB/s | 750kB/s |
 
 Remarks: For memory, using max seems OK since the curve quickly (10
 min) reaches the max and never decreases.
@@ -173,8 +173,8 @@ TODO: Purpose
 | CPU avg                            | 0.03 | 0.06 | 0.13 | 0.21 |
 | #connection avg                    |   68 |   72 |  100 |  132 |
 | #connection tot (more stationnary) |   79 |   85 |  120 |  170 |
-| # select / s                       | todo |      |      |      |
-| # update / s                       | todo |      |      |      |
+| #select / s                        | todo |      |      |      |
+| #update / s                        | todo |      |      |      |
 Remarks: Lineare.
 
 TODO: What we could say
