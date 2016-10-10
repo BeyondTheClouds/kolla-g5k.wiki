@@ -43,8 +43,7 @@ boot_and_list concurrency=50 times=100
 
 More concretely : 
 #+BEGIN_SRC sh
-./kolla-g5k.py ;  sleep 500; ./kolla-g5k.py bench --scenarios=vanilla-boot-delete-then-boot-list.txt --times=100 --concurrency=50 --wait=100 ; sleep 300; ./kolla-g5k.py ben|
-ch --scenarios=vanilla-boot-delete-then-boot-list.txt --times=100 --concurrency=50 --wait=100
+./kolla-g5k.py ;  sleep 500; ./kolla-g5k.py bench --scenarios=vanilla-boot-delete-then-boot-list.txt --times=100 --concurrency=50 --wait=100 ; sleep 300; ./kolla-g5k.py bench --scenarios=vanilla-boot-delete-then-boot-list.txt --times=100 --concurrency=50 --wait=100
 #+END_SRC sh
 
 #+BEGIN_SRC sh
