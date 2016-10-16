@@ -164,7 +164,8 @@ Running 8 schedulers on 8 hosts is easy with kolla-g5k, but running 8 schedulers
 docker run -ti --net=host  -v /scheduler_1:/var/log/kolla:rw -v /etc/localtime:/etc/localtime:ro -v /etc/kolla/nova-scheduler/:/var/lib/kolla/config_files/:ro -e  "KOLLA_SERVICE_NAME=nova-scheduler" -e "KOLLA_CONFIG_STRATEGY=COPY_ALWAYS" -e "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" -e "KOLLA_BASE_DISTRO=centos" -e "KOLLA_INSTALL_TYPE=binary" -e "KOLLA_INSTALL_METATYPE=rdo" -e "PS1=$(tput bold)($(printenv KOLLA_SERVICE_NAME))$(tput sgr0)[$(id -un)@$(hostname -s) $(pwd)]$ " --name nova_scheduler_1 -d kolla/centos-binary-nova-scheduler:2.0.2
 #+END_SRC sh 
 
-
+Note : the service hostname will be the same, the database will hold only one record for the scheduler.
+Is it an issue. succesfull benchmarks have been run using this configuration.
 
 
 
