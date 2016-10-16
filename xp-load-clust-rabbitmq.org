@@ -121,3 +121,37 @@ all tests passed
 
 ** Conclusion
 
+* load-clust-rabbit-cpt20-nfk50-sched8-tuned-handshake-timeout-rally-times-10000
+
+Goal : see if the system can handle the load in the long term (times = 10000)
+
+** Observation :
+
+- Many 504 errors starting at iteration #9000.
+- Mysql connections is hitting the 2000 connection limit of haproxy
+
+** Conclusion :
+
+Let's confirm with a second run 
+
+* load-clust-rabbit-cpt20-nfk50-sched8-tuned-handshake-timeout-rally-times-10000-2
+
+** Observation :
+
+confirmed
+
+* load-clust-rabbit-cpt20-nfk50-sched8-tuned-handshake-timeout-rally-times-10000-4
+
+Goal : Increase haproxy limit (global maxconn: 100000 and frontend 2000)
+
+** Observation: 
+
+all test passed
+
+** Conclusion
+
+Makes haproxy as transparent as possible makes life easier! 
+
+
+
+
