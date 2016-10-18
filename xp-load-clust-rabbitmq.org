@@ -168,6 +168,7 @@ repeat the above for each scheduler (a small bash script will fit)
 
 Note : the service hostname will be the same, the database will hold only one record for the scheduler.
 Is it an issue ? Benchmarks have been run successfully using this configuration.
+Note: On g5k, it's maybe a better idea to use /tmp as parent directory (size limitation on / otherwise)
 
 
 
